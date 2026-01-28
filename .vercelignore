@@ -1,0 +1,11 @@
+# Tests and Jest (not needed for Vercel build)
+__tests__
+**/*.test.ts
+**/*.test.tsx
+jest.config.mjs
+jest.setup.js
+coverage
+
+# Local env (use Vercel Env Vars instead)
+.env
+.env*.local
